@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Pintor for Pinterest</title>
+  <meta name="description" content="Privacy Policy for the Pintor for Pinterest browser extension. 100% local processing with no external servers, accounts, or tracking.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #182230;
+      --muted: #526074;
+      --border: #dfe6f0;
+      --accent: #e60023;
+      --accent-soft: #fff0f2;
+      --link: #1d4ed8;
+      --code-bg: #eef2f7;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #162238;
+        --text: #e6edf7;
+        --muted: #9fb0c7;
+        --border: #2a3a58;
+        --accent: #ff4d67;
+        --accent-soft: rgba(255, 77, 103, 0.14);
+        --link: #7cb3ff;
+        --code-bg: #0d1626;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--card);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn.is-active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 24px 20px;
+      }
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .summary {
+      margin: 0 0 28px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 10px 10px 0;
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span class="brand-badge">P</span>
+        <span>Pintor for Pinterest</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+      </div>
+    </div>
+
+    <main class="card">
+      <!-- English (default visible without JavaScript) -->
+      <article id="policy-en" lang="en">
+        <h1>Privacy Policy for Pintor for Pinterest</h1>
+        <div class="meta">
+          <span><strong>Effective Date:</strong> December 26, 2026</span>
+          <span class="pill">Version v1.0</span>
+        </div>
+
+        <p class="summary">
+          Pintor for Pinterest ("Pintor", "the Extension") operates <strong>100% locally</strong> inside your browser.
+          We do not collect, transmit, sell, or share any personal data, browsing history, credentials, search queries, or downloaded media with the developer or any third parties.
+        </p>
+
+        <h2>1. No Personal Data Collection or External Servers</h2>
+        <p>Pintor does not operate any backend servers and does not require account registration, login, or API keys. All analytics calculations, niche scores, gallery generation, and file exports happen exclusively on your local device.</p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>To provide its functionality, Pintor stores the following data strictly in your browser on your own device:</p>
+        <ul>
+          <li><strong>Extension settings</strong> (interface language, light/dark theme, overlay display mode, and HTML catalog toggle) stored in <code>chrome.storage.local</code>.</li>
+          <li><strong>Cached pin metadata and bookmarks</strong> (publicly visible pin data loaded by Pinterest pages you visit, such as save counts, dates, titles, board/creator names, and media URLs) stored in <code>chrome.storage.local</code>. You can delete this cache at any time using the <em>Clear Cache</em> button in the Pintor Dashboard.</li>
+          <li><strong>Selected download folder reference</strong> (a browser File System Access API directory handle) stored locally in the extension's IndexedDB so Pintor can save pins and update <code>pintor_gallery.html</code> inside the folder you chose.</li>
+        </ul>
+
+        <h2>3. Permissions Usage</h2>
+        <p>Pintor requests only the permissions required for its core features:</p>
+        <ul>
+          <li><strong>Pinterest regional domains (<code>*.pinterest.*</code>, 17 regional TLDs):</strong> Used to passively read pin metadata already loaded by your browser on Pinterest pages and to display the metrics overlay, Niche Analyzer panel, and quick-action buttons.</li>
+          <li><strong>Pinterest media CDN (<code>*.pinimg.com</code>):</strong> Used only when you explicitly download a pin or export an <code>.xlsx</code> spreadsheet with embedded thumbnails.</li>
+          <li><strong><code>storage</code> &amp; <code>unlimitedStorage</code>:</strong> Used to store your preferences, bookmarks, and cached pin analytics locally without hitting the default 10 MB quota during research sessions.</li>
+          <li><strong><code>downloads</code>:</strong> Used as a fallback to save pin images and videos via Chrome's Downloads manager when no custom folder is selected or when folder access has not been re-granted after a browser restart.</li>
+        </ul>
+
+        <h2>4. Third-Party Services &amp; Remote Code</h2>
+        <p>Pintor does not include any third-party analytics, advertising SDKs, tracking pixels, or remotely hosted executable code. All libraries (including ExcelJS for local <code>.xlsx</code> export) are bundled directly inside the extension package.</p>
+
+        <h2>5. Independent Tool Disclaimer</h2>
+        <p>Pintor is an independent browser extension and is not affiliated with, endorsed by, or sponsored by Pinterest, Inc.</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If future versions of Pintor introduce any changes affecting privacy or data handling, this Privacy Policy will be updated accordingly with a new effective date and version number.</p>
+
+        <h2>7. Contact</h2>
+        <p>If you have any questions about this Privacy Policy or the Extension, please contact: <a href="mailto:simplkit7@gmail.com">simplkit7@gmail.com</a></p>
+      </article>
+
+      <!-- Russian translation (optional switcher) -->
+      <article id="policy-ru" lang="ru" class="hidden">
+        <h1>Политика конфиденциальности Pintor for Pinterest</h1>
+        <div class="meta">
+          <span><strong>Дата вступления в силу:</strong> 26 декабря 2026 г.</span>
+          <span class="pill">Версия v1.0</span>
+        </div>
+
+        <p class="summary">
+          Pintor for Pinterest («Pintor», «Расширение») работает <strong>на 100% локально</strong> внутри вашего браузера.
+          Мы не собираем, не передаём, не продаём и не раскрываем разработчику или третьим лицам никакие персональные данные, историю просмотров, учётные данные, поисковые запросы или скачанные файлы.
+        </p>
+
+        <h2>1. Отсутствие сбора персональных данных и внешних серверов</h2>
+        <p>Pintor не использует собственные серверы и не требует регистрации, входа в аккаунт или API-ключей. Все расчёты аналитики, оценка ниш, создание локальной галереи и экспорт файлов выполняются исключительно на вашем устройстве.</p>
+
+        <h2>2. Данные, хранящиеся локально на вашем устройстве</h2>
+        <p>Для работы функций Pintor сохраняет следующие данные исключительно в вашем браузере:</p>
+        <ul>
+          <li><strong>Настройки расширения</strong> (язык интерфейса, светлая/тёмная тема, режим отображения плашек и переключатель HTML-каталога) — в <code>chrome.storage.local</code>.</li>
+          <li><strong>Локальный кэш метаданных пинов и закладки</strong> (публично отображаемые данные пинов со страниц Pinterest, которые вы открываете: количество сохранений, даты, названия, имена досок/авторов и URL медиа) — в <code>chrome.storage.local</code>. Кэш можно удалить в любой момент кнопкой <em>«Сбросить кэш»</em> в Дашборде Pintor.</li>
+          <li><strong>Ссылка на выбранную папку загрузки</strong> (дескриптор папки File System Access API) — в локальном IndexedDB расширения, чтобы сохранять скачанные файлы и обновлять <code>pintor_gallery.html</code> в выбранной вами папке.</li>
+        </ul>
+
+        <h2>3. Использование разрешений</h2>
+        <p>Pintor запрашивает только разрешения, необходимые для основных функций:</p>
+        <ul>
+          <li><strong>Региональные домены Pinterest (<code>*.pinterest.*</code>, 17 доменов):</strong> используются для пассивного чтения метаданных пинов, уже загруженных вашим браузером на страницах Pinterest, и отображения плашек метрик, панели анализа ниши и кнопок быстрого сохранения.</li>
+          <li><strong>Медиа-CDN Pinterest (<code>*.pinimg.com</code>):</strong> используется исключительно при явном скачивании пина пользователем или при экспорте таблицы <code>.xlsx</code> со встроенными превью.</li>
+          <li><strong><code>storage</code> и <code>unlimitedStorage</code>:</strong> используются для локального хранения настроек, закладок и кэша аналитики пинов без ограничения стандартной квотой 10 МБ.</li>
+          <li><strong><code>downloads</code>:</strong> используется как резервный способ сохранения изображений и видео через загрузки Chrome, если пользователь не выбрал свою папку или ещё не подтвердил доступ к ней после перезапуска браузера.</li>
+        </ul>
+
+        <h2>4. Сторонние сервисы и удалённый код</h2>
+        <p>Pintor не содержит сторонней аналитики, рекламных SDK, пикселей отслеживания или удалённо загружаемого исполняемого кода. Все библиотеки (включая ExcelJS для локального экспорта в <code>.xlsx</code>) встроены непосредственно в пакет расширения.</p>
+
+        <h2>5. Отказ от ответственности</h2>
+        <p>Pintor является независимым браузерным расширением и не связан с Pinterest, Inc., не одобрен и не спонсируется ею.</p>
+
+        <h2>6. Изменения политики</h2>
+        <p>Если в будущих версиях Pintor появятся изменения, влияющие на конфиденциальность или обработку данных, эта политика будет обновлена с указанием новой даты вступления в силу и номера версии.</p>
+
+        <h2>7. Контакты</h2>
+        <p>По всем вопросам, связанным с настоящей Политикой конфиденциальности или работой расширения, пишите на: <a href="mailto:simplkit7@gmail.com">simplkit7@gmail.com</a></p>
+      </article>
+    </main>
+
+    <footer>
+      Pintor for Pinterest · Privacy Policy v1.0 · <a href="mailto:simplkit7@gmail.com">simplkit7@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-btn');
+      var enArticle = document.getElementById('policy-en');
+      var ruArticle = document.getElementById('policy-ru');
+
+      function setLang(lang) {
+        var isRu = lang === 'ru';
+        enArticle.classList.toggle('hidden', isRu);
+        ruArticle.classList.toggle('hidden', !isRu);
+        document.documentElement.lang = isRu ? 'ru' : 'en';
+        buttons.forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.getAttribute('data-lang') === lang);
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-lang'));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
